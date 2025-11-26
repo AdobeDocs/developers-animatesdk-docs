@@ -10,7 +10,7 @@ symbolInstance.blendMode
 
 #### Description
 
-Property; a string that specifies the blending mode to be applied to a movie clip symbol. Acceptable values are "normal", "layer", "multiply", "screen", "overlay", "hardlight", "lighten", "darken", "difference", "add", "subtract", "invert", "alpha", and "erase".
+Property; a string that specifies the blending mode to be applied to a movie clip symbol. Acceptable values are "normal", "layer", "multiply", "screen", "overlay", "hardLight", "lighten", "darken", "difference", "add", "subtract", "invert", "alpha", and "erase".
 
 #### Example
 
